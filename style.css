@@ -1,0 +1,16 @@
+  #colorBox {
+      width: 200px;
+      height: 200px;
+      background-color: lightgray;
+      transition: background-color 0.3s;
+    }
+
+    todoApp {
+        margin-bottom: 30px;
+
+
+    }
+    textApp {
+        margin-top: 30px;
+        
+    }
